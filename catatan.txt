@@ -1,0 +1,200 @@
+        <tabel>
+            <tr>
+                <th>no.</th>
+                <th class="Nicname">Nama</th>
+                <th class="NO">NIM</th>
+                <th class="Jusrusan">Prodi</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Carolina Runtulalo</td>
+                <td>250105014</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Edward G Dalero</td>
+                <td>250105004</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Rangga Tarussy</td>
+                <td>250105009</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Destol Radja Yikawa</td>
+                <td>250105027</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Anastasya Tucunan</td>
+                <td>250105015</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Olivia kundimang</td>
+                <td>250105010</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Syaloom Marcell Runtuwene</td>
+                <td>250105003</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>Suciyati Tobuek</td>
+                <td>250105013</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>Cintami harimisa</td>
+                <td>250105007</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>karunia Nelsi kambey</td>
+                <td>250105031</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>11</td>
+                <td>luis panti</td>
+                <td>250105032</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>12</td>
+                <td>Novriansyah Porayow</td>
+                <td>250105005</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>13</td>
+                <td>Jhouwan purukan</td>
+                <td>250105002</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>14</td>
+                <td>Hermanus wisabla</td>
+                <td>250105017</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>15</td>
+                <td>Aliyani Abdulrahman</td>
+                <td>250105024</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>16</td>
+                <td>Clay Worotitjan</td>
+                <td>250105008</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>17</td>
+                <td>Rionaldo Gogani</td>
+                <td>250105019</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>18</td>
+                <td>Petra Datu</td>
+                <td>250105036</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>19</td>
+                <td>Amelda losoiyo</td>
+                <td>250105016</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>20</td>
+                <td>Stefani Elisabeth pontoh</td>
+                <td>250105030</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>21</td>
+                <td>Nataniel Salindeho</td>
+                <td>250105021</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>22</td>
+                <td>Farel Lengkong</td>
+                <td>250105020</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>23</td>
+                <td>Fabrizio wullur</td>
+                <td>250105001</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>24</td>
+                <td>Seplon Yando</td>
+                <td>250105012</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>25</td>
+                <td>Messi Efraim Wantah</td>
+                <td>250105029</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>26</td>
+                <td>Herlino Seba</td>
+                <td>250105022</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>27</td>
+                <td>yosua gama</td>
+                <td>250105025</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>28</td>
+                <td>Yeremia salendu</td>
+                <td>250105018</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>29</td>
+                <td>Roden Wehantouw</td>
+                <td>250105028</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>30</td>
+                <td>Vannov Wendersteyt</td>
+                <td>250105026</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>31</td>
+                <td>Joeany Marsha Christy</td>
+                <td>250105006</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td>32</td>
+                <td>janet Pangumbahas</td>
+                <td>250105011</td>
+                <td>Sistem Informasi</td>
+            </tr>
+        </tabel>
